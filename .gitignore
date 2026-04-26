@@ -1,0 +1,22 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+pubspec.lock
+build/
+
+# Android
+android/.gradle/
+android/app/build/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/
+
+# Misc
+*.log
+*.tmp
+*.swp
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "136161224149",
+    "project_id": "etec-project-35287",
+    "storage_bucket": "etec-project-35287.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136161224149:android:e682b52726973973d5095c",
+        "android_client_info": {
+          "package_name": "com.example.flutterproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWWjUjlIsem8Ym9jEocbjgm-XZOcA-shg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
